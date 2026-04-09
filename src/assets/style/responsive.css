@@ -1,0 +1,35 @@
+/* 全局响应式设计样式 */
+/* 通用布局容器（后续页面可直接复用） */
+.app-responsive-page {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* 响应式设计 */
+@media (max-width: 1200px) {
+  .app-responsive-page {
+    max-width: 1000px;
+    padding: 16px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .app-responsive-page {
+    max-width: 100%;
+    padding: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-responsive-page {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-responsive-page {
+    padding: 6px;
+  }
+}

@@ -1,0 +1,20 @@
+
+/* .form-item-full.is-required .el-form-item__content {
+  position: relative;
+  padding-left: 1.2em;
+}
+
+.form-item-full.is-required .el-form-item__content::before {
+  content: "*";
+  color: #f56c6c;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  line-height: 1;
+}
+
+.form-item-full .el-form-item__error {
+  margin-left: 16px;
+} */
